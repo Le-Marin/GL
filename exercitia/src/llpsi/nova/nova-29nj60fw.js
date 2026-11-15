@@ -209,7 +209,7 @@ $_GET({
       <div>5b. Cum tabellārius ōstium valdē <div class="area" data-key="pulsāret">pulsāre</div>, iānitor ē somnō excitātus est.</div>
       <div>6a. Orpheus, cum pulchrē <div class="area" data-key="caneret">canere</div>, ferās allicere solēbat.</div>
       <div>6b. Orpheus, cum pulchrē <div class="area" data-key="canat">canere</div>, ferās allicere solet.</div>
-      <div>7a. Cum Mārcum ōstium percutientem <div class="area" data-key="audīret">{{audīre</div>, Quīntus Syram interrogāvit quid fieret.</div>
+      <div>7a. Cum Mārcum ōstium percutientem <div class="area" data-key="audīret">audīre</div>, Quīntus Syram interrogāvit quid fieret.</div>
       <div>7b. Cum Mārcum ōstium percutientem <div class="area" data-key="audiat">audīre</div>, Quīntus Syram interrogat quid fīat.</div>
       <div>8a. Mercātor, cum nautās mercēs ē nāve ēicientēs <div class="area" data-key="intueātur">intuērī</div>, trīstis est.</div>
       <div>8b. Mercātor, cum nautās mercēs ē nāve ēicientēs <div class="area" data-key="intuērētur">intuērī</div>, trīstis erat.</div>
@@ -281,16 +281,16 @@ $_GET({
       <div><div class="area">quantī</div> <div class="area">tantī</div> <div class="area">magnī</div> <div class="area">parvī</div> <div class="area">plūris</div> <div class="area">minōris</div></div>
       <div><br></div>
       <div class="sc">
-      <div><span class="ff"><i>Exempla</i>:<span style="white-space: pre;">	</span>Mēdus: “<b>Quantī</b> (= Quot nummīs) cōnstat ānulus aureus?”</span></div>
-      <div><span class="ff"><span style="white-space: pre;">		</span><span style="white-space: pre;">	</span>Albīnus: “Ānulus aureus centum nummīs cōnstat: <b>plūris</b><br>
-        (= maiōre pretiō) cōnstat quam ānulus ferreus;<br>
-        ānulus ferreus <b>minōris</b> (= minōre pretiō) cōnstat<br>
-        quam ānulus aureus”.</span></div>
-      <div><span class="ff"><span style="white-space: pre;">		</span><span style="white-space: pre;">	</span>Gubernātor: “<b>Quantī</b> aestimās nautārum vītam?”</span></div>
-      <div><span class="ff"><span style="white-space: pre;">		</span><span style="white-space: pre;">	</span>Mercātor: “Nautārum vītam <b>parvī</b> aestimō; mercēs vērō<br>
-        meās <b>magnī</b> aestimō; mercēs meās <b>plūris</b> aestimō<br>
-        quam nautārum vītam (= nautārum vītam <b>minōris</b> aestimō<br>
-        quam mercēs meās)”.</span></div>
+        <div class="ff"><i>Exempla</i>:<span style="white-space: pre;">		</span>Mēdus: “<b>Quantī</b> (= Quot nummīs) cōnstat ānulus aureus?”</div>
+        <div class="ff"><span style="white-space: pre;">			</span>Albīnus: “Ānulus aureus centum nummīs cōnstat: <b>plūris</b><br>
+          <span style="white-space: pre;">			</span>(= maiōre pretiō) cōnstat quam ānulus ferreus;<br>
+          <span style="white-space: pre;">			</span>ānulus ferreus <b>minōris</b> (= minōre pretiō) cōnstat<br>
+          <span style="white-space: pre;">			</span>quam ānulus aureus”.</div>
+        <div class="ff"><span style="white-space: pre;">			</span>Gubernātor: “<b>Quantī</b> aestimās nautārum vītam?”</div>
+        <div class="ff"><span style="white-space: pre;">			</span>Mercātor: “Nautārum vītam <b>parvī</b> aestimō; mercēs vērō<br>
+          <span style="white-space: pre;">			</span>meās <b>magnī</b> aestimō; mercēs meās <b>plūris</b> aestimō<br>
+          <span style="white-space: pre;">			</span>quam nautārum vītam (= nautārum vītam <b>minōris</b> aestimō<br>
+          <span style="white-space: pre;">			</span>quam mercēs meās)”.</div>
       </div>
       <div><br></div>
       <div>1. Tlēpolemus: “<div class="area" data-key="quantī"></div> (= Quot numm<div class="area" data-key="īs"></div>) cōnstat illud pallium?” Tabernārius: “Istud pallium octōgintā numm<div class="area" data-key="īs"></div> cōnstat: <div class="area" data-key="tantī"></div> igitur cōnstat quam hoc, quod septuāgintā numm<div class="area" data-key="īs"></div> cōnstat”.</div>
