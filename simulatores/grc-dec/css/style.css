@@ -370,7 +370,7 @@ button {
     max-width: 0;
     max-height: none !important;
     display: flex;
-    flex-direction: column;
+    flex-direction: column-reverse;
     overflow-x: auto;
     scrollbar-width: thin;
   }
